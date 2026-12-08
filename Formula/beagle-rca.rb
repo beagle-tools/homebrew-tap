@@ -6,7 +6,7 @@
 class BeagleRca < Formula
   desc "Root-cause analysis workspaces for incidents, in the terminal"
   homepage "https://github.com/beagle-tools/beagle-tools/tree/main/rca"
-  version "0.40.0"
+  version "0.40.1"
   license "Apache-2.0"
 
   # Replaced by the unified `beagle` formula (`beagle rca …`). Deleted one
@@ -17,19 +17,19 @@ class BeagleRca < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/beagle-tools/beagle-tools/releases/download/beagle-rca-v0.40.0/beagle-rca-aarch64-apple-darwin.tar.gz"
-      sha256 "18f969857739f1b021cf72de1f9d9ae3f36b550615b77763d4d6cd7c4621ade6"
+      url "https://github.com/beagle-tools/beagle-tools/releases/download/beagle-rca-v0.40.1/beagle-rca-aarch64-apple-darwin.tar.gz"
+      sha256 "d4afdc146256001d74f84fb058be47bfe089710765ef82f94141963c09284c31"
     end
     on_intel do
-      url "https://github.com/beagle-tools/beagle-tools/releases/download/beagle-rca-v0.40.0/beagle-rca-x86_64-apple-darwin.tar.gz"
-      sha256 "3844d227ed2c1a6d29324bdb4339945bc523466b8e64262845da36bb4e20fc4e"
+      url "https://github.com/beagle-tools/beagle-tools/releases/download/beagle-rca-v0.40.1/beagle-rca-x86_64-apple-darwin.tar.gz"
+      sha256 "0d6033d11d2978457cb81a0ad33cfaa11054285675b45558d6909597d6e4f7c6"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/beagle-tools/beagle-tools/releases/download/beagle-rca-v0.40.0/beagle-rca-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "6c3c8246fcc0cc427f59523c7c2b06d3ef79b1f23af665d3ee014568230d114c"
+      url "https://github.com/beagle-tools/beagle-tools/releases/download/beagle-rca-v0.40.1/beagle-rca-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "bc3a9d8ddae23bc62b7543c79a852db1e6470a1a1b9d58544c18cb28c5c0be9e"
     end
   end
 
