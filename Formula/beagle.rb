@@ -6,24 +6,24 @@
 class Beagle < Formula
   desc "Developer tools in one command: RCA workspaces, PR recaps, agent tracking, more"
   homepage "https://github.com/beagle-tools/beagle-tools/tree/main/beagle"
-  version "0.32.0"
+  version "0.33.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/beagle-tools/beagle-tools/releases/download/beagle-cli-v0.32.0/beagle-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "9ce733c4c6f8895f96af67e9683026553a4a64f481e3e7689ef81408b14a174c"
+      url "https://github.com/beagle-tools/beagle-tools/releases/download/beagle-cli-v0.33.0/beagle-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "c331225e66cafd2c41d998ab2c694ebc0521304733791c2601cc30484fc136f8"
     end
     on_intel do
-      url "https://github.com/beagle-tools/beagle-tools/releases/download/beagle-cli-v0.32.0/beagle-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "5b385ee470daf7304653d389cc49599931018e453cd79a2748e9e00eca163394"
+      url "https://github.com/beagle-tools/beagle-tools/releases/download/beagle-cli-v0.33.0/beagle-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "6235f9f62871c7967dff0215b77558da174725e01528ffe6aef69917ae396c58"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/beagle-tools/beagle-tools/releases/download/beagle-cli-v0.32.0/beagle-cli-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "d7e3f7825b12935e2772bc96a595fc2c595a941fbe63c674a58760a9250e2e9e"
+      url "https://github.com/beagle-tools/beagle-tools/releases/download/beagle-cli-v0.33.0/beagle-cli-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "3b52dc026b6940f37bd4b088cf78a594ad87df60c84f8e7b1687b9020a28c96c"
     end
   end
 
