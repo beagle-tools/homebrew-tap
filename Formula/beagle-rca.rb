@@ -18,18 +18,18 @@ class BeagleRca < Formula
   on_macos do
     on_arm do
       url "https://github.com/beagle-tools/beagle-tools/releases/download/beagle-rca-v0.52.0/beagle-rca-aarch64-apple-darwin.tar.gz"
-      sha256 "a8783819b821b30b2a51058eff2f962bbb6e07663e0fdad80a635138eaed985a"
+      sha256 "e8a3c7830842a7070633153a5a87072d7a4bcdafd43e680b56134dbd02cb4821"
     end
     on_intel do
       url "https://github.com/beagle-tools/beagle-tools/releases/download/beagle-rca-v0.52.0/beagle-rca-x86_64-apple-darwin.tar.gz"
-      sha256 "ebb6cdc8f50d2eb083e533edfc9db2e93208c54e2f9814ea27637c3341170625"
+      sha256 "a2b1f9c1e80037d9a410055723646bec5399b5a87ad7558062d8f5dd7afb4db0"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/beagle-tools/beagle-tools/releases/download/beagle-rca-v0.52.0/beagle-rca-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "2c47527c9580da7d9a99a54019e0b1094a233b9d00d89d350fce9903e7766b47"
+      sha256 "5d28cda916cf3f7d596b547273fab385494fa95679a57f7d68b250ac140cd384"
     end
   end
 
