@@ -6,24 +6,24 @@
 class Beagle < Formula
   desc "Developer tools in one command: RCA workspaces, PR recaps, agent tracking, more"
   homepage "https://github.com/beagle-tools/beagle-tools/tree/main/beagle"
-  version "0.37.0"
+  version "0.38.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/beagle-tools/beagle-tools/releases/download/beagle-cli-v0.37.0/beagle-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "6292ebe2c0bce3f75f8b90b53d1fdace74d0981be8ee34f2fba4af333250a583"
+      url "https://github.com/beagle-tools/beagle-tools/releases/download/beagle-cli-v0.38.0/beagle-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "78117238c72703525f7982d2120b82aaf642a24a5aecf0d99aed50c01ecd23f6"
     end
     on_intel do
-      url "https://github.com/beagle-tools/beagle-tools/releases/download/beagle-cli-v0.37.0/beagle-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "7ab4f52fefb757266cae8347189bdc8c154eb3823227ca92bc0e794520e5b96c"
+      url "https://github.com/beagle-tools/beagle-tools/releases/download/beagle-cli-v0.38.0/beagle-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "6d4289a04dd64978b9d368ee42be548d5d19d9fa3fc99ef500fa8bca76625a18"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/beagle-tools/beagle-tools/releases/download/beagle-cli-v0.37.0/beagle-cli-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "aff204b3e8391dc296deae4eed989b8e0e67c34ea99fda73ead15d95bbd29c1b"
+      url "https://github.com/beagle-tools/beagle-tools/releases/download/beagle-cli-v0.38.0/beagle-cli-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "efe4d7bd3c60db8d20025733cf5c3533ba8854e4946a5e34d29297f67f3e5543"
     end
   end
 
@@ -52,6 +52,10 @@ class Beagle < Formula
       (`agentd`, `beagle-agentd`), which go away in the next release:
         beagle agent daemon install   # agentd → beagle agent daemon run
         beagle rca agent install      # beagle-agentd → beagle rca agentd run
+
+      After `brew upgrade beagle` the agent daemons move onto the new binary
+      by themselves within a minute; `beagle agent daemon restart` does it at
+      once (`beagle doctor` warns while agentd still runs the old version).
     EOS
   end
 
