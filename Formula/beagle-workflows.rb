@@ -6,7 +6,7 @@
 class BeagleWorkflows < Formula
   desc "Local agent scheduler: agentd daemon, agentctl CLI and agenttop TUI"
   homepage "https://github.com/beagle-tools/beagle-tools/tree/main/agent"
-  version "0.25.0"
+  version "0.26.0"
   license "Apache-2.0"
 
   # Replaced by the unified `beagle` formula (`beagle agent …`). Deleted one
@@ -18,12 +18,12 @@ class BeagleWorkflows < Formula
   depends_on :macos
 
   on_arm do
-    url "https://github.com/beagle-tools/beagle-tools/releases/download/beagle-workflows-v0.25.0/beagle-workflows-aarch64-apple-darwin.tar.gz"
-    sha256 "c48ac2fd7805db25ba3b454f912f43714bcd9bcb0be72529de59d0301c327375"
+    url "https://github.com/beagle-tools/beagle-tools/releases/download/beagle-workflows-v0.26.0/beagle-workflows-aarch64-apple-darwin.tar.gz"
+    sha256 "f5d1a9761f581579e56b7ee89e77ce1485c4d22998cddae1d3b607760fc25037"
   end
   on_intel do
-    url "https://github.com/beagle-tools/beagle-tools/releases/download/beagle-workflows-v0.25.0/beagle-workflows-x86_64-apple-darwin.tar.gz"
-    sha256 "47283e061ca20181a61494be745499a78d277731c44f9a56ded898c3071d4030"
+    url "https://github.com/beagle-tools/beagle-tools/releases/download/beagle-workflows-v0.26.0/beagle-workflows-x86_64-apple-darwin.tar.gz"
+    sha256 "ea4e786626837d37a3946e1c9ae878e9a0f1eabe47a175f9c4107af5e3b8e7b3"
   end
 
   def install
